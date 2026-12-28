@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tactical War — Jungle Flag Capture Arena | WD Leung</title>
+  <style>
+    :root {
+      --bg: #141913;
+      --panel: #1e261c;
+      --panel-alt: #273124;
+      --border: #3a4836;
+      --text: #eef4ea;
+      --muted: #a6b49e;
+      --gold: #facc15;
+      --green: #4ade80;
+      --red: #ef4444;
+      --cyan: #67e8f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at top center, #253022 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 18px 64px;
+    }
+    .hero {
+      background: linear-gradient(145deg, #242d21, #171d16);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.48);
+      margin-bottom: 24px;
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: rgba(250, 204, 21, 0.12);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 4vw, 40px);
+      color: #fffbeb;
+      letter-spacing: 0.03em;
+    }
+    h1 span { color: var(--gold); }
+    .subtitle {
+      font-size: 17px;
+      color: #d4e0cc;
+      margin: 0 0 20px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 2px solid transparent;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #141913;
+    }
+    .btn-secondary {
+      background: var(--panel-alt);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn:hover { opacity: 0.92; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--gold);
+    }
+    .card p {
+      margin: 0;
+      color: #d4e0cc;
+      font-size: 14px;
+    }
+    .section-box {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .section-box h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      color: var(--green);
+    }
+    .powerups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .pu-item {
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .pu-item strong {
+      display: block;
+      color: var(--gold);
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+    .pu-item span {
+      font-size: 13px;
+      color: #d4e0cc;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #f8faf5;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="tag">Portrait Jungle Tactical Flag Arena</div>
+      <h1><span>Tactical War</span> 叢林戰術搶旗對決</h1>
+      <p class="subtitle">
+        直屏單手／雙人同機野戰奪旗！3 HP 快節奏士兵對決 —— 善用木箱掩體與五大戰術道具，先奪 10 支金色旗幟即勝。<br />
+        Fast-paced top-down jungle flag battles on one phone: first side to capture 10 Golden Flags wins!
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./privacy.html">Privacy Policy / 私隱政策</a>
+        <a class="btn btn-secondary" href="mailto:w_dmail@hotmail.com">Contact Developer: w_dmail@hotmail.com</a>
+        <a class="btn btn-secondary" href="./app-ads.txt">app-ads.txt</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <article class="card">
+        <h2>Solo Flag / 單人搶旗</h2>
+        <p>30 個漸進式叢林關卡挑戰智能 AI 士兵，靈活運用沙包、輪胎與木箱掩體，率先集滿 10 支金色旗幟過關。</p>
+      </article>
+      <article class="card">
+        <h2>2P Flag Duel / 2P對決搶旗</h2>
+        <p>面對面單機雙人對決！紅兵底部操控、藍兵頂部 180° 鏡像操控，隨時隨地與好友零延遲交鋒。</p>
+      </article>
+      <article class="card">
+        <h2>2P Flag Co-op / 2P合作搶旗</h2>
+        <p>P1（紅兵）與 P2（綠兵）無友傷並肩迎戰雙 CPU 小隊，在 30 關合作挑戰中協力奪旗通關。</p>
+      </article>
+    </div>
+
+    <section class="section-box">
+      <h2>Tactical Arsenal &amp; Arena Rules / 戰術裝備與規則</h2>
+      <div class="powerups">
+        <div class="pu-item">
+          <strong>Shield / 能量護盾</strong>
+          <span>啟動 4.0 秒完全無敵護盾，強行衝線奪旗！</span>
+        </div>
+        <div class="pu-item">
+          <strong>Triple Shot / 三連發 (5發)</strong>
+          <span>連發 5 輪三向散射彈幕，封鎖敵方奪旗路線。</span>
+        </div>
+        <div class="pu-item">
+          <strong>Shock Bullet / 電擊子彈 (3發)</strong>
+          <span>命中目標麻痺定身 0.8 秒（0 HP 傷害），打斷搶旗節奏！</span>
+        </div>
+        <div class="pu-item">
+          <strong>Power Bullet / 強力彈 (2發)</strong>
+          <span>單發造成 2 HP 重創並一擊粉碎木箱掩體。</span>
+        </div>
+        <div class="pu-item">
+          <strong>Turbo &amp; Auto-Crates / 加速與自動補木箱</strong>
+          <span>極速移動搶佔金旗，搭配自動補充木箱掩體（最多 3 個）隨時築牆防禦。</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Developer:</strong> WD Leung &middot;
+        <strong>Package:</strong> <code>com.addplus.pixeltankarena</code> &middot;
+        <strong>Email:</strong> <a href="mailto:w_dmail@hotmail.com">w_dmail@hotmail.com</a>
+      </div>
+      <div>
+        <a href="./privacy.html">Privacy Policy / 私隱政策</a> &middot;
+        <a href="./app-ads.txt">app-ads.txt</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
